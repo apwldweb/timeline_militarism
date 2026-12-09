@@ -1,0 +1,246 @@
+<script>
+	import { base } from '$app/paths';
+	import HeroScene from '$lib/components/HeroScene.svelte';
+	import Beat from '$lib/components/Beat.svelte';
+	import Prose from '$lib/components/Prose.svelte';
+	import RichText from '$lib/components/RichText.svelte';
+	import Chart from '$lib/components/Chart.svelte';
+	import Figure from '$lib/components/Figure.svelte';
+	import LayeredFigure from '$lib/components/LayeredFigure.svelte';
+	import ParallaxLead from '$lib/components/ParallaxLead.svelte';
+
+	import StatCard from '$lib/components/StatCard.svelte';
+	import Reveal from '$lib/components/Reveal.svelte';
+	import Reversal from '$lib/components/Reversal.svelte';
+	import SwapIcon from '$lib/components/SwapIcon.svelte';
+	import JobsWaffle from '$lib/charts/JobsWaffle.svelte';
+	import CouldBuyScrolly from '$lib/charts/CouldBuyScrolly.svelte';
+
+	import Scrolly from '$lib/components/Scrolly.svelte';
+	import Step from '$lib/components/Step.svelte';
+	import CaseMap from '$lib/components/CaseMap.svelte';
+	import CTABanner from '$lib/components/CTABanner.svelte';
+	import SourceList from '$lib/components/SourceList.svelte';
+	import ArmsFlowSankey from '$lib/charts/ArmsFlowSankey.svelte';
+	import TopProducers from '$lib/charts/TopProducers.svelte';
+	// All narrative copy is authored in a Google Doc as ArchieML and pulled into
+	// this JSON by `npm run fetch-copy` (see scripts/fetch-copy.mjs).
+	import copy from '$lib/data/copy.json';
+
+	const { beat1, beat2, beat3, beat4, beat5, cta, sources } = copy;
+
+	// Beat 2 "same hands" build-in — paint order verified against
+	// Hands-Full-Reference.png (see scripts/optimize-illustrations.mjs).
+	const handsLayers = ['countries', 'lines', 'weapons', 'hands'].map((slug) => ({
+		src: `${base}/illustrations/hands/${slug}-1800.webp`,
+		srcset: `${base}/illustrations/hands/${slug}-900.webp 900w, ${base}/illustrations/hands/${slug}-1800.webp 1800w`
+	}));
+
+	// Beat 3's lead is split: its first sentence floats over the hands artwork
+	// (ParallaxLead), the remainder opens the beat as prose. Falls back to the
+	// whole lead on the artwork if the doc copy ever loses the sentence break.
+	const beat3Break = beat3.lead.indexOf('. ') + 1;
+	const beat3LeadTop = beat3Break > 0 ? beat3.lead.slice(0, beat3Break) : beat3.lead;
+	const beat3LeadRest = beat3Break > 0 ? beat3.lead.slice(beat3Break).trim() : '';
+
+	// beat3.body3 is a lead-in plus four bullets. The bullets drive the
+	// "what it could buy" scrolly, one goal per step, in the Doc's order.
+	const couldBuyLead = beat3.body3.split('\n-')[0].trim();
+	const couldBuySteps = beat3.body3
+		.split('\n-')
+		.slice(1)
+		.map((b) => b.trim());
+
+</script>
+
+<HeroScene title={copy.hero.title} cases={copy.cases} />
+
+<main id="main">
+
+<Beat id="beat-1" label={beat1.label} bg="paper">
+<Prose lead><RichText md={beat1.lead} /></Prose>
+<Prose><RichText md={beat1.body1} /></Prose>
+
+<Chart
+	id="rah8W"
+	title={beat1.charts[0].title}
+	source={beat1.charts[0].source}
+	staticSrc="{base}/charts/01_world_military_spending.png"
+/>
+
+<Prose><RichText md={beat1.body2} /></Prose>
+
+<ParallaxLead lead={beat2.lead}>
+<Figure
+	wide
+	src="{base}/illustrations/section/un-table-1800.webp"
+	srcset="{base}/illustrations/section/un-table-900.webp 900w, {base}/illustrations/section/un-table-1800.webp 1800w"
+	sizes="(min-width: 1280px) 1104px, 100vw"
+	alt="Five delegates of the UN Security Council — China, France, Russia, the United Kingdom and the United States, named by the flags on their nameplates — sit at a horseshoe table whose lower half is built from stacked wooden arms crates, the UN emblem on the floor before them."
+/>
+</ParallaxLead>
+</Beat>
+
+<Beat id="beat-2" label={beat2.label} bg="mil-50">
+<Prose><RichText md={beat2.body1} /></Prose>
+
+<Chart
+	id="RSLzC"
+	title={beat2.charts[0].title}
+	source={beat2.charts[0].source}
+	staticSrc="{base}/charts/02_arms_exporters_p5.png"
+/>
+
+<!-- Wrapped so the scrolly carries the same --spacing-step rhythm every <Chart>
+     block does, instead of relying on its neighbours' collapsed margins. The
+     wider max-w-6xl measure is deliberate here: the scrolly is full-width. -->
+<div class="my-[var(--spacing-step)]">
+<!-- Below lg the graphic pins straight under this heading. At lg+ the graphic
+     is vertically centred in a full-height sticky column, which left the heading
+     far above the chart (APWLD review) — so there it rides inside the graphic.
+     Only one of the two is ever displayed. -->
+<div class="mx-auto mb-3 max-w-6xl px-6 lg:hidden">
+	<h3 class="text-[length:var(--text-h2)]">{beat2.scrollyHeading}</h3>
+</div>
+
+<Scrolly>
+{#snippet graphic(active)}
+<h3 class="mb-4 hidden text-[length:var(--text-h2)] lg:block">{beat2.scrollyHeading}</h3>
+<ArmsFlowSankey stage={active} highlights={beat2.steps.map((s) => s.highlight)} />
+{/snippet}
+
+{#each beat2.steps as step, i}
+<Step index={i}>
+<Prose><RichText md={step.text} /></Prose>
+</Step>
+{/each}
+</Scrolly>
+
+<p class="mx-auto mt-2 max-w-6xl px-6 text-sm text-slate">Source: {beat2.scrollySource}</p>
+</div>
+
+<ParallaxLead lead={beat3LeadTop} placement="above">
+<LayeredFigure
+	layers={handsLayers}
+	aspect="3500 / 2474"
+	alt="Two grey-suited hands pull red puppet strings stretched across a map of the Asia-Pacific; missiles, jets and warships lie scattered around its edges."
+/>
+</ParallaxLead>
+</Beat>
+
+<Beat id="beat-3" label={beat3.label} bg="paper">
+{#if beat3LeadRest}<Prose lead><RichText md={beat3LeadRest} /></Prose>{/if}
+<Prose><RichText md={beat3.body1} /></Prose>
+
+<Chart
+	id="eTfQM"
+	title={beat3.charts[0].title}
+	source={beat3.charts[0].source}
+	staticSrc="{base}/charts/03_military_share_of_budget.png"
+/>
+
+<Prose><RichText md={beat3.body2} /></Prose>
+
+<Chart
+	id="ULGAS"
+	title={beat3.charts[1].title}
+	source={beat3.charts[1].source}
+	staticSrc="{base}/charts/05_health_spending_by_income.png"
+/>
+
+<Prose><RichText md={couldBuyLead} /></Prose>
+
+<div class="my-[var(--spacing-step)]">
+<Scrolly wide>
+{#snippet graphic(active)}
+<CouldBuyScrolly stage={active} heading={beat3.charts[2].title} />
+{/snippet}
+
+{#each couldBuySteps as step, i}
+<Step index={i}>
+<Prose><RichText md={step} /></Prose>
+</Step>
+{/each}
+</Scrolly>
+
+<p class="mx-auto mt-2 max-w-6xl px-6 text-sm text-slate">Source: {beat3.charts[2].source}</p>
+</div>
+
+<Prose><RichText md={beat3.body4} /></Prose>
+
+<Chart title={beat3.charts[3].title} source={beat3.charts[3].source}>
+	<JobsWaffle />
+</Chart>
+
+<Prose><RichText md={beat3.body5} /></Prose>
+
+<!-- SwapIcon draws its own inline glyphs (all ten exist in the component's
+registry), so this never actually needed illustrator art. DESIGN-SYSTEM §4, §6.2. -->
+<div
+	class="mx-auto my-[var(--spacing-step)] grid max-w-3xl grid-cols-2 gap-x-6 gap-y-8 px-6 sm:grid-cols-3 lg:grid-cols-5"
+	role="list"
+	aria-label="Each unit of military spending is a unit of care forgone"
+>
+	<SwapIcon from="missile" to="grain" labelFrom="Missile" labelTo="Grain" delay={0} />
+	<SwapIcon from="jet" to="book" labelFrom="Jet" labelTo="Schoolbooks" delay={120} />
+	<SwapIcon from="tank" to="bed" labelFrom="Tank" labelTo="Hospital bed" delay={240} />
+	<SwapIcon from="warship" to="solar" labelFrom="Warship" labelTo="Solar" delay={360} />
+	<SwapIcon from="drone" to="droplet" labelFrom="Drone" labelTo="Clean water" delay={480} />
+</div>
+
+<Figure
+	wide
+	src="{base}/illustrations/section/pipes-1800.webp"
+	srcset="{base}/illustrations/section/pipes-900.webp 900w, {base}/illustrations/section/pipes-1800.webp 1800w"
+	sizes="(min-width: 1280px) 1104px, 100vw"
+	alt="A pipe with one wide-open tap gushing onto a fighter jet, while the taps over schoolbooks, medicine and crops barely drip."
+/>
+</Beat>
+
+<Beat id="beat-4" label={beat4.label} bg="mil-900" tone="light">
+<Prose lead><RichText md={beat4.lead} /></Prose>
+
+<CaseMap cases={copy.cases} />
+
+<div class="mx-auto my-[var(--spacing-step)] grid max-w-3xl grid-cols-1 gap-10 px-6 sm:grid-cols-3">
+	{#each beat4.stats as s}
+		<StatCard value={Number(s.value)} suffix={s.suffix} label={s.label} />
+	{/each}
+</div>
+
+{#if beat4.body1}<Prose><RichText md={beat4.body1} /></Prose>{/if}
+</Beat>
+
+<Beat id="beat-5" label={beat5.label} bg="paper">
+<Prose lead><RichText md={beat5.lead} /></Prose>
+<Prose><RichText md={beat5.body1} /></Prose>
+
+<Chart
+	id="gSs9Y"
+	title={beat5.charts[0].title}
+	source={beat5.charts[0].source}
+	staticSrc="{base}/charts/04_defense_stocks.png"
+/>
+
+<Chart title={beat5.charts[1].title} source={beat5.charts[1].source}>
+	<Reveal><TopProducers /></Reveal>
+</Chart>
+
+<Prose><RichText md={beat5.body2} /></Prose>
+
+<Reversal>
+
+{#if beat5.reversalLead}<Prose lead><RichText md={beat5.reversalLead} /></Prose>{/if}
+
+<Prose><RichText md={beat5.reversalBody} /></Prose>
+
+</Reversal>
+</Beat>
+
+</main>
+
+<CTABanner heading={cta.heading} body={cta.body} links={cta.links ?? []} />
+
+<SourceList intro={sources.body} items={sources.items ?? []}>
+<RichText md={sources.body} />
+</SourceList>

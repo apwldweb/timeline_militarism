@@ -1,0 +1,261 @@
+{
+	"hero": {
+		"title": "Militarism's Grip Over Peoples' Resources"
+	},
+	"beat1": {
+		"label": "The Rising Tide of Militarism",
+		"lead": "In 2025, the world spent more on its militaries than in any year on record: [[countup:2.9|US$| trillion|1]].",
+		"body1": "That is the **eleventh consecutive year** of growth. The sharpest jump came the year before: in 2024 military spending surged [[countup:9.4|| per cent|1]] — the steepest year-on-year rise **since at least 1988** — and more than **100 countries** raised their military budgets. What happened in 2024 was not an isolated incident either. It follows a trend that has been decades in the making.\n\nThe drivers are not mysterious. The Russia–Ukraine war and the Israeli-led genocide in Gaza pulled European and Middle Eastern budgets sharply upward, while China's expansion and Japan's rearmament did the same across Asia and the Pacific. And as inflation eased after 2023, governments that had pleaded poverty over nurses' wages and school budgets found room for weapons.",
+		"charts": [
+			{
+				"title": "The rising tide: world military spending, 1988–2025",
+				"source": "SIPRI Military Expenditure Database, 1949–2025"
+			}
+		],
+		"body2": "The United Nations projects that global military spending could reach **between US$4.7 and US$6.6 trillion by 2035** — roughly a doubling within a decade.\n\nThe centre of gravity is in the Asia Pacific, which is now **the largest arms-importing region on earth**, taking in about **a third** of all major-weapons imports worldwide. Regional military spending climbed from **US$627 billion in 2024 to US$678 billion in 2025** — up **55 per cent across the decade**. **China alone accounts for roughly half** the region's total."
+	},
+	"beat2": {
+		"label": "The Imperial Powers Controlling the World",
+		"lead": "Where do all these weapons come from? Far fewer places than you might think.",
+		"body1": "**One country supplies almost half the world's arms. Across 2020 to 2024, the United States accounted for 43 per cent of all exports — more than the next four suppliers combined.** The remainder is barely less concentrated: France (9.6 per cent), Russia (7.8 per cent), China (5.9 per cent) and Germany (5.6 per cent). These five countries account for **nearly three-quarters** of the global trade.",
+		"charts": [
+			{
+				"title": "Five countries, three-quarters of the world's arms",
+				"source": "SIPRI, Trends in International Arms Transfers — five-year window, 2020–2024"
+			}
+		],
+		"scrollyHeading": "Arms flows into Asia and the Pacific",
+		"steps": [
+			{
+				"text": "Now look at who those sellers are. **All five permanent members of the UN Security Council (P5) — the United States, France, Russia, China and the United Kingdom — rank among the world's top seven arms exporters**, and together they supply about **70 per cent** of all weapons traded. The top four exporters are all P5 powers.",
+				"highlight": "all"
+			},
+			{
+				"text": "These are the same governments charged, under the UN Charter, with maintaining international peace and security. The hands that draft the resolutions are the hands that stock the arsenals. It is a structural conflict of interest: the states that decide when the world goes to war, and when it stops, are the same states whose industries are paid either way.",
+				"highlight": "from: Russia, United States, France, China"
+			},
+			{
+				"text": "The buying is concentrated too, and much of it lands in the Asia-Pacific. **India is the second-largest arms importer in the world** (8.3 per cent of global imports).",
+				"highlight": "into: India"
+			},
+			{
+				"text": "**Pakistan, Japan and Australia** also sit among the global top ten.",
+				"highlight": "into: Pakistan, Japan, Australia"
+			},
+			{
+				"text": "New alliances deepen the pattern: **AUKUS** (Australia, the UK and the US) will put nuclear-powered submarines in Australian hands. The submarines are not simply handed over: the arrangement gives the US and UK a standing reason to **patrol Asia-Pacific waters**, extending their own reach through a regional proxy.",
+				"highlight": "members: United States, Australia, United Kingdom"
+			},
+			{
+				"text": "While **the Quad** (the US, Japan, India and Australia) binds four militaries into a standing security dialogue. For the region both mean the same thing: more foreign hardware, more foreign presence, and less room for the countries of Asia and the Pacific to choose real sovereignty.",
+				"highlight": "members: United States, Japan, India, Australia"
+			}
+		],
+		"scrollySource": "SIPRI Arms Transfers Database, delivered TIV 2015–2025"
+	},
+	"beat3": {
+		"label": "Guns Over People",
+		"lead": "Every dollar spent on the military is a dollar not spent on health, on food, on schools, on a liveable climate. This is not an abstract comparison but rather a real question of government budget allocation that affects the lives of millions.",
+		"body1": "Take Burma/Myanmar, where **about [[countup:32|| per cent|0]] of all government spending goes to the military** (2024, the latest year SIPRI reports for the country) — the highest share in the region. This is nearly a third of the national budget, while clinics close their doors. Singapore spends 18 per cent of its budget on the military, Pakistan 14 per cent, South Korea 11 per cent. And the direction is upward. Across the Asia-Pacific, military budgets are climbing: China's is the region's largest, and Japan has embarked on its biggest military buildup since the Second World War, while medical clinics, classrooms and social protection are left to compete for what remains.",
+		"charts": [
+			{
+				"title": "Guns over people: military spending as a share of the national budget",
+				"source": "SIPRI Military Expenditure Database, 2025 — except Burma/Myanmar, where 2024 is the latest year reported"
+			},
+			{
+				"title": "The care gap: government health spending by income group",
+				"source": "World Bank / WHO, 2023"
+			},
+			{
+				"title": "What a fraction of military spending could buy",
+				"source": "UN/WFP, WHO/Gavi, UNEP, UNESCO — shares of 2025 world military spending"
+			},
+			{
+				"title": "More jobs in care than in arms",
+				"source": "Pollin & Garrett-Peltier, PERI/UMass — US economy, 2011"
+			}
+		],
+		"body2": "That choice shows up most starkly in health. In 2023, governments in **low-income countries spent just 1.07 per cent of GDP on health, against 7.89 per cent in high-income countries**. This is a sevenfold gap in what a society puts toward keeping its people alive. And when the state pulls back from health, the work does not vanish — it falls on women. Every clinic that never opens, every nurse never hired, becomes unpaid care carried by mothers, daughters and sisters. Militarised budgets are paid for in women's time and labour.",
+		"body3": "Now hold that US$2.9 trillion or one year of global military spending against what the world says it cannot afford:\n\n- **Less than 4 per cent** of one year's military spending — about **US$93 billion a year** — could **end world hunger** by 2030 *(UN/WFP, 2025)*.\n- **About 10 per cent** — around **US$285 billion** — could **fully vaccinate every child on earth** *(WHO/Gavi, Immunization Agenda 2030)*.\n- **About 13 per cent** — some US$387 billion — could cover **developing countries' entire annual climate-adaptation bill** *(UNEP, 2024)*.\n- **US$5 trillion** — about **175 per cent of a single year's military spending**, so under two years of it — would buy **twelve years of quality schooling for every child** in low- and lower-middle-income countries *(UNESCO GEM)*.",
+		"body4": "The trade off is not just in terms of what government services are foregone, it also affects what kinds of jobs are created. Dollar for dollar, **care builds more livelihoods than killing does**. In the US economy, **US$1 billion** supports about **17,200 jobs in health care, 26,700 jobs in education and 16,800 jobs in clean energy — but only 11,200 in the military** *(PERI/UMass, US economy, 2011)*.",
+		"body5": "Arms spending is sold as the price of security. But a missile is also a clinic forgone, a jet, a thousand schoolbooks, a warship, a field of solar panels. Security in the battlefield is paid for with insecurity and precariousness in the daily lives of citizens."
+	},
+	"beat4": {
+		"label": "Who pays",
+		"lead": "Numbers tell you the scale. To see the effect more starkly, let’s now look at stories from real people — in the villages, the forests and the shorelines, where the diversion of resources is not a line item but a life.\n\nHere are portraits of three communities, where militarism took the water, the land and the medicine, and where women resisted and fought against it.",
+		"stats": [
+			{
+				"value": "71",
+				"suffix": "%",
+				"label": "of Pa-O villages have no clinic or access to government health services"
+			},
+			{
+				"value": "12859",
+				"suffix": "",
+				"label": "people internally displaced around the Wabu Block, West Papua"
+			},
+			{
+				"value": "1000000",
+				"suffix": "",
+				"label": "square nautical miles of land, sea and sky claimed for US military training and testing around the Northern Mariana Islands"
+			}
+		]
+	},
+	"beat5": {
+		"label": "Who profits",
+		"lead": "So who benefits from all this? Follow the money one step further, to the people for whom the rising tide is simply revenue.",
+		"body1": "The weapons corporations — the merchants of death — have rarely had it so good. The combined arms revenue of the world's **100 largest weapons producers reached about US$632 billion in 2023 and roughly US$679 billion in 2024**. At the top sit US giants: **Lockheed Martin (US$64.7 billion), RTX (US$43.6 billion) and Northrop Grumman (US$37.9 billion)** *(SIPRI Top 100, 2024)*.\n\nWar is good for business and the markets know it. Defence stocks jumped after Russia's 2022 invasion of Ukraine and again after the Gaza genocide began in 2023. Germany's **Rheinmetall has risen more than twentyfold** since the end of 2021. Every escalation is a quarterly result.",
+		"charts": [
+			{
+				"title": "War is good for business: weapons-corporation share prices",
+				"source": "Yahoo Finance (indexed to 100 at end-2021)"
+			},
+			{
+				"title": "The biggest weapons makers",
+				"source": "SIPRI Top 100, 2024"
+			}
+		],
+		"body2": "The region is cashing in too. **South Korea's ‘K-defense’ arms revenue grew 39 per cent**, and firms from China, Japan and India are climbing the global rankings.\n\nThere is also a double standard that holds the whole military-industrial complex in place: international financial institutions enforce **austerity on clinics and classrooms, but never on armies**. The International Monetary Fund (IMF) advice to cap public-sector wage bills blocked the hiring of roughly **three million essential workers across 15 countries** *(ActionAid, 2021)*. Nurses and teachers were told there was no money, in a world spending US$2.9 trillion a year on weapons.",
+		"reversalLead": "And what peace could be, if the money went the other way.",
+		"reversalBody": "We are at a critical time where we can channel resources back into the hands they were taken from. A clinic in every Pa-O village. Papuans secure on their own land. The Marianas' islands, seas and skies returned to their peoples. It only requires that the money we already spend be spent on life rather than on death."
+	},
+	"cases": [
+		{
+			"country": "Burma/Myanmar",
+			"place": "the Pa-O hills",
+			"tag": "Pa-O hills",
+			"stat": "71% of villages have no healthcare clinic",
+			"blurb": "Since the 2021 military coup, healthcare in the Pa-O hills has all but vanished. In 71% of villages, there is no clinic at all. The land is mined instead to fund the guns, and women pay the price in their pregnancies.",
+			"body": "In the Pa-O areas of Southern Shan State, in the years since the 2021 military coup, healthcare has all but vanished. **In 71 per cent of villages there is no clinic and no access to government health services** *(Pa-O Women's Union, PDJ Report 2022–2023)*. Only **3.1 per cent** of villages received any prenatal-health awareness. More than **seven in ten villages** name a clinic as their most urgent unmet need.\n\nThe consequences fall hardest on women. **One in ten pregnant or breastfeeding women** suffered a pregnancy or childbirth complication; half of all women cannot reach healthcare at all. Under martial law, even an emergency can be blocked by soldiers at checkpoints, and the journey to care can end at a barrier.\n\nBefore the coup, Burma/Myanmar spent **4.68 per cent of its national budget on health** (2019). Afterwards, that money was cut and shifted towards the military.\n\n> International sanctions precipitated the military junta to extract resources for main income to buy weapons.\n> — Pa-O Women's Union, PDJ Report 2022–2023\n\n\nAt the **Tigyit coal mine and power plant in Pinlaung township**, fly ash and acid rain have been linked by community monitors to skin disease and breathing illnesses. Among women, this has led to **miscarriages, stillbirth and babies born with incomplete limbs** *(PYO, Poison Clouds, 2011; Pa-O Women's Union, 2023)*. While the land is mined to fund the guns, the women pay the price in their pregnancies. The Pa-O Women's Union, which documented all of this, is also the body stepping into the gap — running **prenatal and maternal care for displaced women**, a six-month women's leadership school, and, since 2018, safe houses for survivors of violence.",
+			"figure": "Grassroots scene panel 1 (most important) — Pa-O health worker at an empty medicine shelf."
+		},
+		{
+			"country": "West Papua",
+			"place": "Intan Jaya",
+			"tag": "Intan Jaya",
+			"stat": "12,859 people displaced",
+			"blurb": "Beneath Intan Jaya lies the Wabu Block, a gold reserve the soldiers guard: 12,859 people displaced, ringed by 23 military outposts, so the ground can be mined.",
+			"body": "West Papua was annexed by Indonesia after Dutch colonial rule, through a UN-backed consultation, the Act of Free Choice, that Papuans have contested ever since; the territory has been militarised through the decades of armed conflict that followed. Beneath the highlands of Intan Jaya lies the **Wabu Block**, a gold reserve estimated at **8.1 million ounces** — and held by the Indonesian state through the company MIND ID / ANTAM. Where the gold is, the soldiers soon follow. Of the **17 security posts in Sugapa field of Intan Jaya, 15 were built after October 2019**, as the state moved to secure the 69,118-hectare concession it had granted to its own mining company *(Amnesty International, Gold Rush, 2022)*.\n\n**Roughly 12,859 people are internally displaced**, ringed by **23 military outposts**, and **52 of the area's 59 schools have stopped functioning** *(Human Rights Monitor, Annual Report 2025)*. Cut off from their gardens, their livestock and their forest, and from healthcare and education, Papuans have been made strangers on their own land so that the ground can be mined.\n\nThe indigenous women of Intan Jaya have resisted this militarisation. They have organised demonstrations at the local police station, built **communal gardens** to feed themselves and their communities, worked through churches and civil society to press their case, and reached up to the **UN Human Rights Council** to advocate for their rights *(APWLD & ELSHAM Papua, 2025)*.\n\n> In the past, we could do our activities freely. We could go to the forest, to the river, and travel from one village to another. But now, it's difficult. Almost all places are occupied by the Indonesian Military and the West Papua National Liberation Army (TPNPB). We are civilians caught in the middle.\n> — Intan Jaya IDPs (female), APWLD & ELSHAM Papua, 2025",
+			"figure": "Grassroots scene panel 2 — Papuan women between forest/river and a militarised mine fence."
+		},
+		{
+			"country": "Northern Mariana Islands",
+			"place": "Saipan, Tinian and Farallon de Medinilla",
+			"tag": "Islands & ancestral land",
+			"stat": "An entire island turned into a bombing range",
+			"blurb": "The United States (US) military claims the Chamorro and Carolinian islands’ land, sea and sky — an entire island, Farallon de Medinilla, taken as a live-fire bombing range.",
+			"body": "The Northern Mariana Islands are the ancestral home of the Chamorro and Carolinian peoples — and a colony of the United States (US), where residents are US citizens who cannot vote for the US president and have no vote in Congress. Decisions about their land, seas and skies are made in Washington by a military that calls the islands a ‘strategic location’.\n\nThe US military's claim is vast. The **Mariana Islands Training and Testing area covers almost one million square nautical miles** of land, sea and sky, swallowing the islands whole. **The entire island of Farallon de Medinilla — No'os in Chamorro — is used as a live-fire target range**, along with parts of Saipan and Tinian. It was from Tinian that the atomic bombs left for Hiroshima and Nagasaki. **Unexploded ordnance from World War II still lies across the islands today**. When the Pentagon moved to expand live-fire training to Tinian and Pagan, the community pushed back hard enough that the military agreed to **scale the training back** *(APWLD Peace FPAR, OCW670, 2023; Honolulu Civil Beat, 2022)*.\n\nWhat the military buildup threatens is the land people live on. Indigenous women fear that the buildup will take even the lands their families are still able to lease back: *‘We will be forced to either sell our livestock or relocate’* — this on islands where **half the population lives below the US poverty line** and their young people are recruited into the very military that takes their land.\n\nNo vote and no consent, but the military's reach over land, sea and sky all the same.\n\n> We will suffer like what other people in the Pacific suffered: loss of family members, hunger, thirst, deprivation of dignity, desperation, hopelessness, bleak aftermath should a war occur, secrecy and insecurity associated with military activities — we will not be allowed to question things.\n> — OCW670 FPAR participant, Northern Mariana Islands",
+			"figure": "Grassroots scene panel 3 — a Chamorro woman with her livestock on leased land; an island under detonation smoke on the horizon (No'os); WWII ordnance half-buried in the foreground."
+		}
+	],
+	"cta": {
+		"body": "The resources exist. The choice is political. Join APWLD's No to Militarism and Imperialist Wars, Feminist Peace & Justice Now! campaign to redirect them back to communities.",
+		"links": [
+			{
+				"label": "Join the campaign",
+				"href": "https://apwld.org/no-to-militarism-and-imperialist-wars-feminist-peace-and-justice-now/"
+			}
+		]
+	},
+	"sources": {
+		"body": "Figures verified in the project research dossier.",
+		"items": [
+			{
+				"org": "SIPRI",
+				"title": "Military Expenditure Database, 1949–2025"
+			},
+			{
+				"org": "SIPRI",
+				"title": "Trends in World Military Expenditure, 2024",
+				"year": "2025",
+				"url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf"
+			},
+			{
+				"org": "SIPRI",
+				"title": "Trends in International Arms Transfers, 2024 (2020–2024 window)",
+				"year": "2025",
+				"url": "https://www.sipri.org/sites/default/files/2025-03/fs_2503_at_2024_0.pdf"
+			},
+			{
+				"org": "SIPRI",
+				"title": "Top 100 Arms-Producing and Military Services Companies",
+				"year": "2024",
+				"url": "https://www.sipri.org/sites/default/files/2024-11/fs_2412_top_100_2023_0.pdf"
+			},
+			{
+				"org": "United Nations",
+				"title": "The Security We Need / The True Cost of Peace",
+				"year": "2025",
+				"url": "https://www.un.org/en/peace-and-security/the-true-cost-of-peace"
+			},
+			{
+				"org": "World Bank",
+				"title": "World Development Indicators — government health and military expenditure",
+				"year": "2023"
+			},
+			{
+				"org": "Pollin & Garrett-Peltier, PERI/UMass",
+				"title": "U.S. Employment Effects of Military and Domestic Spending, 2011 Update (WP151)",
+				"year": "2011"
+			},
+			{
+				"org": "UNEP",
+				"title": "Adaptation Gap Report 2024",
+				"year": "2024"
+			},
+			{
+				"org": "UNESCO",
+				"title": "Global Education Monitoring Report — education finance"
+			},
+			{
+				"org": "UN / WFP",
+				"title": "Cost of ending hunger by 2030",
+				"year": "2025"
+			},
+			{
+				"org": "WHO / Gavi",
+				"title": "Immunization Agenda 2030"
+			},
+			{
+				"org": "Pa-O Women's Union",
+				"title": "PDJ Report 2022–2023",
+				"year": "2023"
+			},
+			{
+				"org": "Pa-O Youth Organisation",
+				"title": "Poison Clouds",
+				"year": "2011"
+			},
+			{
+				"org": "Amnesty International",
+				"title": "Gold Rush (ASA 21/5257/2022)",
+				"year": "2022"
+			},
+			{
+				"org": "Human Rights Monitor",
+				"title": "Annual Report 2025: Human Rights and Conflict in West Papua",
+				"year": "2025"
+			},
+			{
+				"org": "APWLD / OCW670",
+				"title": "Peace FPAR Country Briefer: Northern Mariana Islands",
+				"year": "2023"
+			},
+			{
+				"org": "APWLD & ELSHAM Papua",
+				"title": "Women and Their Rights in the Midst of Armed Conflict: Intan Jaya and Maybrat Cases in West Papua (multi-country research, unpublished)",
+				"year": "2025"
+			},
+			{
+				"org": "Honolulu Civil Beat",
+				"title": "Northern Mariana Islands Says US Military Agreed To Scale Back Training",
+				"year": "2022"
+			},
+			{
+				"org": "ActionAid",
+				"title": "The Public Versus Austerity",
+				"year": "2021"
+			}
+		]
+	}
+}

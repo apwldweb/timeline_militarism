@@ -1,0 +1,158 @@
+@import 'tailwindcss';
+
+/* Self-hosted fonts (print-safe, fast on Vercel) */
+/* `full` (not the default index.css) — the wght-only subset freezes opsz at 9,
+   Fraunces' caption cut, and bakes WONK on, which is what made the display `f`
+   look squiggly at 24-32px. See DESIGN-SYSTEM §2.1. */
+@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource-variable/inter';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/ibm-plex-mono/700.css';
+
+/* ---------------------------------------------------------------------------
+   Design tokens — see DESIGN-SYSTEM.md §1, §2, §8
+   Tailwind v4 CSS-first config: these become utilities (bg-mil-600, text-care-500,
+   font-display, max-w-prose, etc.)
+--------------------------------------------------------------------------- */
+@theme {
+	/* Militarised / structural — sage green */
+	--color-mil-50: #eef1ef;
+	--color-mil-100: #d5ddd7;
+	--color-mil-200: #b0bdb4;
+	--color-mil-300: #889a8d;
+	--color-mil-400: #6b7e70;
+	--color-mil-500: #5e7163;
+	--color-mil-600: #576a5c;
+	--color-mil-700: #45534a;
+	--color-mil-800: #353f39;
+	--color-mil-900: #28302b;
+	--color-mil-950: #161b18;
+
+	/* Care / peace — APWLD orange */
+	--color-care-50: #fdf3e7;
+	--color-care-100: #fae2c6;
+	--color-care-200: #f4c58d;
+	--color-care-300: #eea858;
+	--color-care-400: #ea9740;
+	--color-care-500: #e68a2e;
+	--color-care-600: #ce7416;
+	--color-care-700: #a85b12;
+	--color-care-800: #804616;
+	--color-care-900: #693a16;
+	--color-care-950: #381c09;
+
+	/* Imperial — a single deep red reserved for the United States as arms
+	   seller (Beat 2 Sankey), so it stays distinct from the orange highlight. */
+	--color-imperial-600: #b42318;
+	--color-imperial-700: #912018;
+
+	/* Neutrals — warm, print-aware */
+	--color-ink: #1c1f1d;
+	--color-paper: #f7f5f0;
+	--color-paper-dk: #11140f;
+	--color-mist: #e7e4dc;
+	--color-slate: #5b5f58;
+
+	/* Type */
+	--font-display: 'Fraunces Variable', serif;
+	--font-sans: 'Inter Variable', system-ui, sans-serif;
+	--font-mono: 'IBM Plex Mono', monospace;
+
+	/* Fluid type scale */
+	--text-display: clamp(2.5rem, 6vw, 5rem);
+	--text-h1: clamp(2rem, 4vw, 3.25rem);
+	--text-h2: clamp(1.5rem, 2.5vw, 2rem);
+	/* Sized in container units so the figure scales to its column (e.g. the
+	   3-up StatCard grid), never the viewport — otherwise a long number like
+	   "12,859" overflows a fixed-width column and collides with its neighbour.
+	   Requires an ancestor with container-type:inline-size (see StatCard). */
+	--text-stat: clamp(2.5rem, 24cqi, 7rem);
+	--text-lead: clamp(1.25rem, 2vw, 1.6rem);
+	--text-eyebrow: 0.8125rem;
+	/* Section labels (THE RISING TIDE OF MILITARISM …) — enlarged and bold at
+	   APWLD's request (final inputs, Nov 2026). */
+	--text-beat-label: clamp(1.375rem, 2.6vw, 1.875rem);
+
+	/* Reading measure + section rhythm */
+	--spacing-section: clamp(4rem, 10vh, 9rem);
+	--spacing-step: clamp(3rem, 8vh, 6rem);
+}
+
+/* max-w-prose → 62ch reading column (DESIGN-SYSTEM §2.3) */
+@utility max-w-prose {
+	max-width: 62ch;
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+--------------------------------------------------------------------------- */
+:root {
+	color-scheme: light;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background-color: var(--color-paper);
+	color: var(--color-ink);
+	font-family: var(--font-sans);
+	font-size: 1.125rem;
+	line-height: 1.7;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+	font-family: var(--font-display);
+	line-height: 1.1;
+	font-weight: 500;
+	letter-spacing: -0.01em;
+	/* With the opsz axis present, `font-optical-sizing: auto` tracks the rendered
+	   size — measured f advance runs 0.374em at 24px to 0.302em at 80px, so the
+	   hero gets a true display cut instead of the caption `f`. Pin only WONK,
+	   which turns off the wonky alternates for h / m / n / s / &. */
+	font-optical-sizing: auto;
+	font-variation-settings: 'WONK' 0;
+}
+
+/* Skip link for keyboard users */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	z-index: 100;
+	background: var(--color-care-500);
+	color: var(--color-mil-950);
+	padding: 0.75rem 1.25rem;
+	font-weight: 600;
+}
+.skip-link:focus {
+	left: 1rem;
+	top: 1rem;
+}
+
+/* Visible focus rings everywhere */
+:where(a, button):focus-visible {
+	outline: 2px solid var(--color-care-500);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* Respect reduced motion globally (components also gate their own JS) */
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.001ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.001ms !important;
+	}
+}
